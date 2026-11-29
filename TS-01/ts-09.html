@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TS-09. Задачи из API</title>
+    <script type="module" src="dist/api-tasks.js"></script>
+</head>
+<body>
+    <h1>TS-09. Задачи из API</h1>
+    <button id="load" type="button">Загрузить</button>
+    <button id="cancel" type="button" disabled>Отменить</button>
+    <label for="filter">Показать</label>
+    <select id="filter" disabled>
+        <option value="all">Все задачи</option>
+        <option value="done">Завершённые</option>
+        <option value="open">Незавершённые</option>
+    </select>
+    <p id="status" role="status"></p>
+    <ul id="tasks"></ul>
+</body>
+</html>

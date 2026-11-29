@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TS-06. Импорт каталога</title>
+    <script type="module" src="dist/import-catalog.js"></script>
+</head>
+<body>
+    <h1>TS-06. Импорт каталога</h1>
+    <form id="import-form">
+        <label for="json">Каталог в формате JSON</label><br>
+        <textarea id="json" name="json" rows="7" cols="40" aria-describedby="example"></textarea><br>
+        <button type="submit">Импортировать и сохранить</button>
+        <button id="reset" type="button">Очистить каталог</button>
+    </form>
+    <p id="example">Пример: <code>[{"id":1,"name":"Чай","price":120,"available":true}]</code></p>
+    <p id="status" role="status">Вставь JSON-массив товаров.</p>
+    <ul id="products"></ul>
+</body>
+</html>

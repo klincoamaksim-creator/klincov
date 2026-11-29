@@ -1,0 +1,17 @@
+body {
+    font: 1rem Arial, sans-serif;
+    margin: 20px;
+}
+
+input, select, button {
+    font: inherit;
+    margin-bottom: 8px;
+}
+
+.featured {
+    font-weight: bold;
+}
+
+#status {
+    color: #a11818;
+}

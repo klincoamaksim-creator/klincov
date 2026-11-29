@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TS-08. Форма каталога</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="dist/product-form.js"></script>
+</head>
+<body>
+    <h1>TS-08. Форма каталога</h1>
+    <form id="product-form" novalidate>
+        <label for="name">Название</label>
+        <input id="name" name="name" required><br>
+        <label for="category">Категория</label>
+        <select id="category" name="category" required>
+            <option value="">Выбери категорию</option>
+            <option value="Продукты">Продукты</option>
+            <option value="Посуда">Посуда</option>
+        </select><br>
+        <label for="price">Цена</label>
+        <input id="price" name="price" type="number" min="0.01" step="0.01" required><br>
+        <label for="quantity">Количество</label>
+        <input id="quantity" name="quantity" type="number" min="1" step="1" required><br>
+        <label><input id="featured" name="featured" type="checkbox"> Рекомендуемый товар</label><br>
+        <button type="submit">Добавить</button>
+    </form>
+    <p id="status" role="status"></p>
+    <p id="total"></p>
+    <ul id="products"></ul>
+</body>
+</html>
