@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дневник тренировок</title>
+    <script type="module" src="main.js"></script>
+</head>
+<body>
+    <h1>Дневник тренировок</h1>
+    <form id="form">
+        <label for="exercise">Упражнение</label>
+        <input id="exercise" maxlength="60">
+        <label for="minutes">Минуты</label>
+        <input id="minutes" type="number" min="1" max="180" required>
+        <button>Добавить</button>
+    </form>
+    <p id="error" role="status"></p>
+    <p id="total"></p>
+    <ul id="training"></ul>
+</body>
+</html>

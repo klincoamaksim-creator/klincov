@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Список книг</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="main.js"></script>
+</head>
+<body>
+    <h1>Список книг</h1>
+    <form id="form">
+        <label for="title">Название книги</label>
+        <input id="title" maxlength="80">
+        <button>Добавить</button>
+    </form>
+    <p id="error" role="status"></p>
+    <p id="empty">Книг пока нет.</p>
+    <ul id="books"></ul>
+</body>
+</html>

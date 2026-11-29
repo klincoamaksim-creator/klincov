@@ -1,0 +1,18 @@
+body {
+    font: 1rem Arial, sans-serif;
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 0 12px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+li button {
+    margin-left: 8px;
+}
+
+#error {
+    color: #a11818;
+}

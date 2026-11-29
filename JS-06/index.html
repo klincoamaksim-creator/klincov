@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учёт расходов</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Учёт расходов</h1>
+    <form id="form" novalidate>
+        <label for="title">Описание</label>
+        <input id="title">
+        <label for="amount">Сумма в рублях</label>
+        <input id="amount" inputmode="numeric">
+        <label for="category">Категория</label>
+        <select id="category">
+            <option value="Еда">Еда</option>
+            <option value="Транспорт">Транспорт</option>
+            <option value="Другое">Другое</option>
+        </select>
+        <button>Добавить</button>
+    </form>
+    <p id="error" role="status"></p>
+    <p id="total"></p>
+    <ul id="expenses"></ul>
+</body>
+</html>
