@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Менеджер задач</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Менеджер задач</h1>
+        <form id="task-form" novalidate>
+            <label for="task-title">Новая задача</label>
+            <input id="task-title" name="title" type="text" required minlength="3" maxlength="80"
+                   aria-describedby="task-error">
+            <button type="submit">Добавить</button>
+        </form>
+        <p id="task-error" role="status"></p>
+
+        <label for="task-filter">Показать</label>
+        <select id="task-filter">
+            <option value="all">Все задачи</option>
+            <option value="active">Активные</option>
+            <option value="completed">Выполненные</option>
+        </select>
+
+        <p id="task-count">Всего задач: 0</p>
+        <p id="active-count">Активных задач: 0</p>
+        <p id="empty-message" role="status" hidden></p>
+        <ul id="task-list"></ul>
+        <button id="clear-completed" type="button">Удалить выполненные</button>
+    </main>
+</body>
+</html>

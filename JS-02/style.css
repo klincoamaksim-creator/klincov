@@ -1,0 +1,54 @@
+body {
+    font: 1rem Arial, sans-serif;
+    color: #222;
+    margin: 20px;
+}
+
+main {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+form, .task {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+button, input, select {
+    font: inherit;
+    padding: 5px;
+}
+
+input {
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+#task-error {
+    color: #a11818;
+}
+
+#task-error:empty {
+    margin-bottom: 0;
+}
+
+#task-list {
+    padding-left: 0;
+}
+
+.task {
+    padding: 8px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.task span {
+    flex: 1 1 160px;
+    overflow-wrap: anywhere;
+}
+
+.completed span {
+    text-decoration: line-through;
+    color: #595959;
+}
